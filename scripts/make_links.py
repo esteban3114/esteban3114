@@ -27,11 +27,9 @@ PAD_R = 13             # right padding
 
 # slug, label, url, brand color, icon key
 LINKS = [
-    ("website",   "este-dls.com",       "https://este-dls.com",                                    "#39d353", "globe"),
-    ("x",         "@este_krs",          "https://x.com/este_krs",                                  "#e6edf3", "x"),
-    ("instagram", "@este.dls",          "https://instagram.com/este.dls",                          "#e1306c", "instagram"),
-    ("linkedin",  "Esteban de la Sala", "https://fr.linkedin.com/in/esteban-de-la-sala-5732123b1", "#58a6ff", "linkedin"),
-    ("email",     "email",              "mailto:este3112008@gmail.com",                            "#f0883e", "mail"),
+    ("website",  "este-dls.com",          "https://este-dls.com",                         "#39d353", "globe"),
+    ("linkedin", "Esteban de la Sala",    "https://linkedin.com/in/esteban-de-la-sala",   "#58a6ff", "linkedin"),
+    ("email",    "esteban@este-dls.com",  "mailto:esteban@este-dls.com",                  "#f0883e", "mail"),
 ]
 
 

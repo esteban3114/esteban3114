@@ -20,15 +20,15 @@ STATIC = os.environ.get("STATIC") == "1"
 
 # ─────────────────────────── EDIT ME ───────────────────────────
 HEADER = "esteban3114@github"
-TAGLINE = "builder · self-hoster · CPGE"
+TAGLINE = "Prépa ECG · builder · self-hoster"
 # (key, value, key-color)
 ROWS = [
-    ("Now",        "hq-bot · student-os",              "#39d353"),
-    ("Stack",      "Python · SvelteKit · TypeScript",  "#58a6ff"),
-    ("Infra",      "Docker · Supabase · GH Actions",   "#d2a8ff"),
-    ("Focus",      "automation · self-hosting",        "#f0883e"),
-    ("Highlights", "full-auto issue → PR → deploy",     "#ff7b72"),
-    ("Contact",    "github.com/esteban3114",           "#79c0ff"),
+    ("Now",     "rayon · biblio · student-os",      "#39d353"),
+    ("Stack",   "TypeScript · SvelteKit · Python",  "#58a6ff"),
+    ("Infra",   "Docker · Supabase · Vercel",       "#d2a8ff"),
+    ("Focus",   "study tools · self-hosting",       "#f0883e"),
+    ("Track",   "applied maths & economics",        "#ff7b72"),
+    ("Site",    "este-dls.com",                     "#79c0ff"),
 ]
 # terminal ANSI-ish palette for the color-block footer
 BLOCKS = ["#161b22", "#ff7b72", "#3fb950", "#d29922",
