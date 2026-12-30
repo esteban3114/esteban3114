@@ -1,8 +1,8 @@
 {
   "username": "esteban3114",
-  "generated_at": "2026-12-29T15:06:21Z",
+  "generated_at": "2026-12-30T14:26:42Z",
   "start": "2025-12-28",
-  "end": "2026-12-29",
+  "end": "2026-12-30",
   "weeks": 53,
   "days": [
     {
@@ -1837,18 +1837,23 @@
     },
     {
       "date": "2026-12-29",
-      "count": 5,
+      "count": 13,
       "level": 1
+    },
+    {
+      "date": "2026-12-30",
+      "count": 19,
+      "level": 2
     }
   ],
-  "total": 918,
-  "current_streak": 11,
-  "longest_streak": 11,
+  "total": 945,
+  "current_streak": 12,
+  "longest_streak": 12,
   "best_day": {
     "date": "2026-12-28",
     "count": 70
   },
-  "active_days": 72,
+  "active_days": 73,
   "monthly": {
     "2025-12": 0,
     "2026-01": 0,
@@ -1862,6 +1867,6 @@
     "2026-09": 76,
     "2026-10": 68,
     "2026-11": 91,
-    "2026-12": 363
+    "2026-12": 390
   }
 }
